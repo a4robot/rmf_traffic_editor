@@ -14,7 +14,7 @@ class Generator:
             raise FileNotFoundError(f'input file {input_filename} not found')
 
         with open(input_filename, 'r') as f:
-            y = yaml.load(f, Loader=yaml.CLoader)
+            y = yaml.load(f, Loader=yaml.Loader)
             return Building(y)
 
     def generate_sdf(

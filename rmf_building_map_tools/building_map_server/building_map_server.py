@@ -82,7 +82,7 @@ class BuildingMapServer(Node):
 
     def load_building_yaml(self, map_path):
         with open(map_path, 'r') as f:
-            building = Building(yaml.load(f, Loader=yaml.CLoader), 'yaml')
+            building = Building(yaml.load(f, Loader=yaml.Loader), 'yaml')
 
         self.create_map_msg(building)
 

@@ -23,7 +23,7 @@ def main():
         raise FileNotFoundError(f'input file {args.INPUT_YAML} not found')
 
     with open(args.INPUT_YAML, 'r') as f:
-        y = yaml.load(f, Loader=yaml.CLoader)
+        y = yaml.load(f, Loader=yaml.Loader)
 
     b = Building(y)
 
